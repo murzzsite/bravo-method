@@ -318,7 +318,7 @@ ul{list-style:none}
   .nav.is-open{position:static;padding:0;background:none;border:0;box-shadow:none}
   .nav a{font-size:14px}
   .nav .nav__a1{order:1}.nav .nav__a4{order:2}.nav .nav__a2{order:3}.nav .nav__a3{order:4}
-  .nav .nav__contacts{display:none}
+  .nav .nav__contacts{order:6}
   .nav a:not([class]){order:5}
   .header__actions{display:none}
   .header__inner{height:76px}
