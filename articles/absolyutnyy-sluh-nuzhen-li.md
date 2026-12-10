@@ -9,6 +9,7 @@ author: "Богдан Харченко"
 image: "img/blog/absolyutnyy-sluh-nuzhen-li-1.jpg"
 image_alt: "Мем с Губкой Бобом и радугой: абсолютный слух как что-то волшебное"
 disclaimer: false
+related: [u-menya-net-sluha-medved-na-uho, kak-nauchitsya-igrat-na-slukh-bez-not]
 status: published
 date: 2026-11-16
 ---

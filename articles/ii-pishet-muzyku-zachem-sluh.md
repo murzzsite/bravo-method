@@ -9,6 +9,7 @@ author: "Богдан Харченко"
 image: "img/blog/ii-pishet-muzyku-zachem-sluh-1.jpg"
 image_alt: "Мужчина пожимает плечами: можно писать свою музыку, когда есть ИИ — а зачем? Подпись (опционально): Так думает каждый, у кого в голове всё ещё звучит — но ни одна нота не доходит до гитары. Если это про вас — дочитайте до конца."
 disclaimer: false
+related: [igra-na-sluh-ne-khaltura, kak-nauchitsya-igrat-na-slukh-bez-not]
 status: published
 date: 2026-11-16
 ---

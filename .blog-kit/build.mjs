@@ -230,7 +230,9 @@ function renderArticle(a, { preview = false } = {}) {
   const rt = a.fm.reading_time;
   const url = `${SITE}/blog/${a.slug}/`;
   const h1 = a.fm.h1 || a.fm.title;
-  const related = published.filter(x => x.slug !== a.slug).sort((x, y) => (y.fm.category === a.fm.category) - (x.fm.category === a.fm.category) || y.date.localeCompare(x.date)).slice(0, 3);
+  // related: [slug, ...] в статье задаёт перелинковку клиента; без поля подбираем по рубрике
+  const picked = (Array.isArray(a.fm.related) ? a.fm.related : []).map(s => published.find(x => x.slug === s)).filter(Boolean);
+  const related = picked.length ? picked : published.filter(x => x.slug !== a.slug).sort((x, y) => (y.fm.category === a.fm.category) - (x.fm.category === a.fm.category) || y.date.localeCompare(x.date)).slice(0, 3);
   const faq = Array.isArray(a.fm.faq) ? a.fm.faq.filter(f => f.q && f.a) : [];
   const img = a.fm.image ? (/^https?:/.test(a.fm.image) ? a.fm.image : SITE + '/' + a.fm.image.replace(/^\//, '')) : '';
   const jsonld = [

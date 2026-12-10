@@ -9,6 +9,7 @@ author: "Богдан Харченко"
 image: "img/blog/u-menya-net-sluha-medved-na-uho-1.jpg"
 image_alt: "медведь кричит из кустов — у тебя нет слуха"
 disclaimer: false
+related: [mozhno-li-razvit-sluh-vzroslomu, kak-nauchitsya-igrat-na-slukh-bez-not]
 status: published
 date: 2026-11-16
 ---

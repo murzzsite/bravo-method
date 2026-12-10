@@ -9,6 +9,7 @@ author: "Богдан Харченко"
 image: "img/blog/igra-na-sluh-ne-khaltura-1.jpg"
 image_alt: "Мем: «Играть на слух? Это ж несерьёзно»"
 disclaimer: false
+related: [kak-nauchitsya-igrat-na-slukh-bez-not, absolyutnyy-sluh-nuzhen-li]
 status: published
 date: 2026-11-16
 ---

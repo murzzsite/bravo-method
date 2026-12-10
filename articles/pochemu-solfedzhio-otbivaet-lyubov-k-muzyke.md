@@ -9,6 +9,7 @@ author: "Богдан Харченко"
 image: "img/blog/pochemu-solfedzhio-otbivaet-lyubov-k-muzyke-1.jpg"
 image_alt: "Волан-де-Морт произносит заклинание «Сольфеджио» вместо Авады Кедавры"
 disclaimer: false
+related: [pochemu-ne-uchat-igrat-na-slukh, kak-nauchitsya-igrat-na-slukh-bez-not]
 status: published
 date: 2026-11-16
 ---

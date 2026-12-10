@@ -9,6 +9,7 @@ author: "Богдан Харченко"
 image: "img/blog-vangu-nota.jpg"
 image_alt: "Мем: Вангую, что следующая нота будет..."
 disclaimer: false
+related: [igra-na-sluh-ne-khaltura, absolyutnyy-sluh-nuzhen-li]
 status: published
 date: 2026-10-24
 ---

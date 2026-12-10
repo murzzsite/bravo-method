@@ -9,6 +9,7 @@ author: "Богдан Харченко"
 image: "img/blog/mozhno-li-razvit-sluh-vzroslomu-1.jpg"
 image_alt: "Старик и Джеймс Франко с петлями на шеях из фильма «Баллада Бастера Скраггса»: не поздно ли учиться играть на слух — нет Подпись (опционально): Единственное, что бывает поздно, — это петля. Учиться — никогда."
 disclaimer: false
+related: [u-menya-net-sluha-medved-na-uho, kak-nauchitsya-igrat-na-slukh-bez-not]
 status: published
 date: 2026-11-16
 ---

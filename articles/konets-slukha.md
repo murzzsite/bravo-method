@@ -9,6 +9,7 @@ author: "Богдан Харченко"
 image: "img/blog/konets-slukha-1.jpg"
 image_alt: "Мем: советский агитплакат «А ты успел научиться играть на слух?»"
 disclaimer: false
+related: [pochemu-ne-uchat-igrat-na-slukh, u-menya-net-sluha-medved-na-uho, kak-nauchitsya-igrat-na-slukh-bez-not]
 status: published
 date: 2026-11-22
 ---

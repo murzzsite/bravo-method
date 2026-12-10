@@ -9,6 +9,7 @@ author: "Богдан Харченко"
 image: "img/blog/pochemu-ne-uchat-igrat-na-slukh-1.jpg"
 image_alt: "Мем с удивлённой девочкой: «А меня не учили играть на слух»"
 disclaimer: false
+related: [konets-slukha, pochemu-solfedzhio-otbivaet-lyubov-k-muzyke]
 status: published
 date: 2026-11-22
 ---
