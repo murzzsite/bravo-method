@@ -1,6 +1,6 @@
 {
   "site": "https://bravometod.ru",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "awaiting": [
     {
       "slug": "igra-na-slukh-ili-podbor-naugad",
@@ -17,6 +17,14 @@
       "description": "Как спеть ноты, которых вы не слышали, без разбора на пианино. Что для этого нужно услышать в голове, типичные ошибки и как тренировать навык с преподавателем.",
       "reading_time": "10 мин чтения",
       "preview_url": "https://bravometod.ru/blog/preview/4652a76d149a/kak-pet-po-notam-bez-instrumenta/"
+    },
+    {
+      "slug": "kak-zapisat-melodiyu-iz-golovy-notami",
+      "path": "articles/kak-zapisat-melodiyu-iz-golovy-notami.md",
+      "title": "Как записать мелодию из головы нотами или в программе",
+      "description": "Мелодия звучит внутри, а на бумаге выходит другое: из чего состоит навык записи музыки нотами, типичные ошибки и как его тренировать.",
+      "reading_time": "4 мин чтения",
+      "preview_url": "https://bravometod.ru/blog/preview/ad8cb3f4504e/kak-zapisat-melodiyu-iz-golovy-notami/"
     }
   ],
   "scheduled": [],
