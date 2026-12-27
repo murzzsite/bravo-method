@@ -58,6 +58,12 @@
       return;
     }
 
+    const tracking = new URLSearchParams(location.search);
+    for (const key of ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content']) {
+      const value = tracking.get(key);
+      if (value && /^[a-z0-9_-]{1,64}$/i.test(value)) payload[key] = value;
+    }
+
     btn.disabled = true;
     btn.textContent = 'Отправляем...';
 
@@ -68,6 +74,10 @@
         body: JSON.stringify(payload),
       });
       if (!resp.ok) throw new Error('HTTP ' + resp.status);
+      if (typeof window.ym === 'function') {
+        window.ym(114037946, 'reachGoal', 'lead');
+        window.ym(114037946, 'reachGoal', 'lead_submit');
+      }
       btn.textContent = 'Заявка отправлена ✓';
       form.reset();
     } catch (err) {
@@ -108,7 +118,3 @@
     new IntersectionObserver(es => es.forEach(e => fab.classList.toggle('is-hidden', e.isIntersecting))).observe(quick);
   }
 })();
-
-
-// Цель Метрики «Заявка» (JavaScript-событие lead_submit)
-document.getElementById('leadForm')?.addEventListener('submit', function () { if (window.ym) { ym(114037946, 'reachGoal', 'lead'); ym(114037946, 'reachGoal', 'lead_submit'); } });
